@@ -1,9 +1,8 @@
 <h1><a href="https://github.com/codestates-seb/seb45_main_031/wiki/">Home</a></h1>
 <h1>📌 Ground Rule</h1>
 <ul>
-<li><a href="">팀 규칙</a></li>
-<li><a href="">깃 컨벤션</a></li>
-<li><a href="">코딩 컨벤션</a></li>
+<li><a href="">그라운드 룰</a></li>
+<li><a href="">개발 방식</a></li>
 </ul>
 <h1>🔖 Project Specification</h1>
 <ul>
