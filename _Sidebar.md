@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/codestates-seb/seb45_main_031/wiki/">Home</a></h1>
-<h1>📌 Ground Rule</h1>
+<h1>📌 Rule</h1>
 <ul>
 <li><a href="">그라운드 룰</a></li>
 <li><a href="">개발 방식</a></li>
