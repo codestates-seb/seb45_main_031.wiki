@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/codestates-seb/seb45_main_031/wiki/">Home</a></h1>
 <h1>📌 Rule</h1>
 <ul>
-<li><a href="">그라운드 룰</a></li>
+<li><a href="https://github.com/codestates-seb/seb45_main_031/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
 <li><a href="">개발 방식</a></li>
 </ul>
 <h1>🔖 Project Specification</h1>
