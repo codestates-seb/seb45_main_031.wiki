@@ -7,7 +7,7 @@
 <h1>🔖 Project Specification</h1>
 <ul>
 <li><a href="https://www.notion.so/codestates/eb203c506d1042f8be1e4c382bcb4bde?pvs=4"> 팀 노션페이지 </a></li>
-<li><a href=""> 사용자요구사항정의서 </a></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1vS--muT_pmMt04dagtKrNRhPSxrM1re_MmMDIo1f1w4/edit?usp=sharing"> 사용자요구사항정의서 </a></li>
 <li><a href=""> 화면 정의서 </a></li>
 <li><a href=""> API 명세서 </a></li>
 <li><a href=""> 개발자 체크리스트 </a></li>
