@@ -55,8 +55,10 @@ BE
 
 ## Day 7
 >2023.9.1.금
-![image](https://github.com/codestates-seb/seb45_main_031/assets/122342184/47d4b2dd-0a01-4cae-b9d1-f700576a2bca)
-[그림1] 프로젝트명 투표 결과 (익명, 복수응답 가능, 팀원 전원 참여)
+
+<img src="https://github.com/codestates-seb/seb45_main_031/assets/122342184/47d4b2dd-0a01-4cae-b9d1-f700576a2bca" width="400px" />
+
+[그림1]프로젝트명 투표 결과 (익명, 복수응답 가능, 팀원 전원 참여)
 
 - 프로젝트명 결정 완료 Healthier (부제목 '더 건강하게' 등 생각해보기)
 - 사용자 레벨 로직 1차 논의 (레벨업 기준, 유지 조건, 리셋 여부 등)
