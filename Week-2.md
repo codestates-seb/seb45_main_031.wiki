@@ -8,8 +8,8 @@
 - 사용자요구사항정의서 서식 수정, 공란 임의 기재 → 프로젝트 진행하면서 추가/수정/삭제
 - `ZEP, 디스코드` 팀 온라인 회식 23시~24시
 <img width="400px" alt="image" src="https://github.com/codestates-seb/seb45_main_031/assets/122342184/f1f81b30-aeea-4426-bcba-45dcca5894d4">
-
 <br />
+[그림1] ZEP 온라인 회식 현장 🍻 <br />
 
 FE
 
@@ -63,7 +63,7 @@ ec2-3-34-99-175.ap-northeast-2.compute.amazonaws.com:8080
 
 <img src="https://github.com/codestates-seb/seb45_main_031/assets/122342184/47d4b2dd-0a01-4cae-b9d1-f700576a2bca" width="400px" />
 
-[그림1]프로젝트명 투표 결과 (익명, 복수응답 가능, 팀원 전원 참여)
+[그림2]프로젝트명 투표 결과 (익명, 복수응답 가능, 팀원 전원 참여)
 
 - 프로젝트명 결정 완료 Healthier (부제목 '더 건강하게' 등 생각해보기)
 - 사용자 레벨 로직 1차 논의 (레벨업 기준, 유지 조건, 리셋 여부 등)
