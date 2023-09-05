@@ -16,7 +16,7 @@
 <ul>
 <li><a href="https://github.com/codestates-seb/seb45_main_031/wiki/Week-1"> Week1 </a></li>
 <li><a href="https://github.com/codestates-seb/seb45_main_031/wiki/Week-2"> Week2 </a></li>
-<li><a href=""> Week3 </a></li>
+<li><a href="https://github.com/codestates-seb/seb45_main_031/wiki/Week-3"> Week3 </a></li>
 <li><a href=""> Week4 </a></li>
 <li><a href=""> Week5 </a></li>
 </ul>
